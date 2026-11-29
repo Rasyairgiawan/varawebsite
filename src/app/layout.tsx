@@ -14,10 +14,6 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: "Varawebs - Jasa Pembuatan Website Custom Malang untuk Bisnis & UMKM",
   description: "Jasa pembuatan website, landing page, dan aplikasi custom full coding di Malang untuk bisnis & UMKM.",
-  icons: {
-    icon: "/logo-blue.jpeg",
-    apple: "/logo-blue.jpeg",
-  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
