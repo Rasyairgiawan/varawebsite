@@ -1,3 +1,6 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
 /* Custom Styles dari ke-6 File HTML Asli Anda */
 body {
   font-family: var(--font-outfit), sans-serif;
