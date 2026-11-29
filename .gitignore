@@ -16,7 +16,7 @@
 # next.js
 /.next/
 /out/
-semua_kodingan_web.txt
+semua_kodingan_web*.txt
 
 # production
 /build

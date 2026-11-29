@@ -1,6 +1,15 @@
 export const CLIENT_LOGOS = [
-  "RENATA TOUR", "MANDIRI BANANA", "N1 STORE", "KOFIND COFFEE", 
-  "DIGIKREATIF", "BERKAH JAYA", "INDOTAMA", "ALVARO", "777 LOGISTIC"
+  "SHANAYA SANCTUARY",
+  "JURNAL MENGAJAR",
+  "RUMAH TERAPI",
+  "GEROBAK",
+  "LUMEA AESTHETIC CLINIC",
+  "SIT TUNAS CENDEKIA",
+  "STUFFSUS",
+  "VOYAGECORP",
+  "VELOUR",
+  "PORTOFOLIO PRIBADI",
+  "TUKANG SIAP",
 ];
 
 type PortfolioItem = {
@@ -9,10 +18,10 @@ type PortfolioItem = {
   category: string;
   tagline: string;
   desc: string;
-  url: string;
   theme: string;
   featured: boolean;
   icon: string;
+  image: string;
   video?: string;
 };
 
@@ -20,132 +29,290 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
     id: 1,
     title: "Rumah Terapi",
-    category: "Website Klinik Fisioterapi & Booking Terapi",
+    category: "Website Klinik Fisioterapi",
     tagline: "RUMAH TERAPI",
-    desc: "Website profil klinik & sistem booking jadwal terapi online",
+    desc: "Website klinik fisioterapi dengan informasi layanan dan jadwal terapi.",
+    image: "/portofolio/rumah-terapi.webp",
     video: "/vidio/rumahterapi.mp4",
-    url: "https://wa.me/6285735828392?text=Halo%20Varawebs%2C%20saya%20tertarik%20website%20seperti%20Rumah%20Terapi",
     theme: "bg-slate-900 text-white",
     featured: true,
     icon: "🏥",
   },
   {
     id: 2,
-    title: "Irish Medika",
-    category: "Klinik & Apotek",
-    tagline: "DARI KLINIK KE RUMAH.",
-    desc: "Website company profile untuk Klinik & Apotek Irish Medika, Makassar",
-    url: "#",
-    theme: "bg-[#faf4f0] text-slate-900",
-    featured: false,
-    icon: "🏥",
+    title: "Shanaya Sanctuary",
+    category: "Website Villa & Hotel",
+    tagline: "SHANAYA SANCTUARY",
+    desc: "Website untuk menampilkan informasi dan pengalaman menginap di villa.",
+    image: "/portofolio/shanaya-sanctuary.webp",
+    theme: "bg-sky-950 text-white",
+    featured: true,
+    icon: "🏡",
   },
   {
     id: 3,
-    title: "Kiranafary Pro Class",
-    category: "Edukasi / Beauty Class",
-    tagline: "DARI PEMULA KE PRO.",
-    desc: "Website company profile untuk Kiranafary Pro Class, Bandung",
-    url: "#",
-    theme: "bg-[#faf7f5] text-slate-900",
+    title: "Jurnal Mengajar",
+    category: "Teaching Journal & School Management App",
+    tagline: "JURNAL MENGAJAR",
+    desc: "Aplikasi jurnal mengajar dan pengelolaan aktivitas sekolah.",
+    image: "/portofolio/jurnalmengajar.png",
+    theme: "bg-blue-950 text-white",
     featured: false,
-    icon: "💄",
+    icon: "📚",
   },
   {
     id: 4,
-    title: "Kofind Coffee Co.",
-    category: "E-commerce / Coffee",
-    tagline: "DARI ROASTERY KE RUMAHMU.",
-    desc: "Website e-commerce Kofind Coffee Co. · Surabaya",
-    url: "https://kofindcoffee.com/",
-    theme: "bg-[#121212] text-white",
-    featured: true,
-    icon: "☕",
+    title: "Gerobak",
+    category: "Food Ordering & Culinary Management App",
+    tagline: "GEROBAK",
+    desc: "Aplikasi pemesanan makanan dan pengelolaan usaha kuliner.",
+    image: "/portofolio/gerobak.jpeg",
+    theme: "bg-amber-950 text-white",
+    featured: false,
+    icon: "🍽️",
   },
   {
     id: 5,
-    title: "N1STORE",
-    category: "Top Up Game / Produk Digital",
-    tagline: "DARI KLIK KE DIAMOND.",
-    desc: "Platform Top Up Game Instant 24/7",
-    url: "https://n1store.store/",
-    theme: "bg-[#0e0f1a] text-white",
+    title: "Lumea Aesthetic Clinic",
+    category: "Website Klinik Estetika",
+    tagline: "LUMEA AESTHETIC CLINIC",
+    desc: "Website klinik estetika untuk memperkenalkan layanan dan informasi klinik.",
+    image: "/portofolio/lumea.webp",
+    theme: "bg-rose-950 text-white",
     featured: true,
-    icon: "⚡",
+    icon: "✨",
   },
   {
     id: 6,
-    title: "Mandiri Banana Indonesia",
-    category: "Agribisnis / Pertanian",
-    tagline: "DARI HULU KE HILIR.",
-    desc: "Website company profile untuk agribisnis Pisang Barangan Jumbo Merah",
-    url: "https://mandiribananaindonesia.com/",
-    theme: "bg-gradient-to-b from-[#1b3a29] to-[#0f2419] text-white",
+    title: "SIT Tunas Cendekia",
+    category: "PPDB Online · Website Sekolah",
+    tagline: "SIT TUNAS CENDEKIA",
+    desc: "Website sekolah dengan informasi pendidikan dan pendaftaran siswa baru.",
+    image: "/portofolio/scholl.png",
+    theme: "bg-emerald-950 text-white",
+    featured: false,
+    icon: "🎓",
+  },
+  {
+    id: 7,
+    title: "Stuffsus",
+    category: "E-commerce Fashion & Apparel",
+    tagline: "STUFFSUS",
+    desc: "Website e-commerce untuk katalog dan penjualan produk fashion.",
+    image: "/portofolio/stuffsus.webp",
+    theme: "bg-slate-950 text-white",
+    featured: false,
+    icon: "👕",
+  },
+  {
+    id: 8,
+    title: "VoyageCorp",
+    category: "Web App Travel Korporat",
+    tagline: "VOYAGECORP",
+    desc: "Aplikasi web untuk kebutuhan perjalanan korporat.",
+    image: "/portofolio/voyagecorp.webp",
+    theme: "bg-indigo-950 text-white",
     featured: true,
-    icon: "🍌",
+    icon: "✈️",
+  },
+  {
+    id: 9,
+    title: "Velour",
+    category: "App e-commerce Fashion & Apparel",
+    tagline: "VELOUR",
+    desc: "Aplikasi e-commerce untuk produk fashion dan apparel.",
+    image: "/portofolio/velour.png",
+    theme: "bg-neutral-950 text-white",
+    featured: false,
+    icon: "👜",
+  },
+  {
+    id: 10,
+    title: "Portofolio Pribadi",
+    category: "Website Personal Branding",
+    tagline: "PORTOFOLIO PRIBADI",
+    desc: "Website personal branding untuk menampilkan profil dan karya.",
+    image: "/portofolio/portofolio-pribadi.webp",
+    theme: "bg-violet-950 text-white",
+    featured: false,
+    icon: "💼",
+  },
+  {
+    id: 11,
+    title: "Tukang Siap",
+    category: "Aplikasi On-Demand Service",
+    tagline: "TUKANG SIAP",
+    desc: "Aplikasi layanan on-demand untuk menghubungkan pengguna dengan jasa.",
+    image: "/portofolio/tukangsiap.png",
+    theme: "bg-orange-950 text-white",
+    featured: false,
+    icon: "🛠️",
   },
 ];
 
 export const REELS_DATA = [
   {
     id: 1,
-    title: "Review Struktur Website Bisnis",
-    badge: "Bikin Website",
-    subtitle: "Tips UX meningkatkan conversion rate",
-    views: "1.168 views",
-    url: "https://www.instagram.com/reel/Db5QbLhRNKm/",
+    title: "Rumah Terapi",
+    badge: "Varawebs",
+    subtitle: "Website klinik fisioterapi",
+    url: "https://www.instagram.com/varawebs/",
     highlight: false,
-    image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuBBzIsBt6j9GGuB3NNeKYvjcgMGUDEnj6gWcFN32Bopgh6ePaQY6bC775uDhDXtWfkRY5VqYdak0ruduyMnoR7cckHdEtPy4IGI8NIQLEZcK9RpRUa3WcdNMeAnzo2wBWG2MAbVqMZDFrXeA--QTQW5sZFhySfvFEeoaJL_DU_Z2E5uwCbjVIqG93zqh536sMjVn6QwH2JbpCoItPXpbVZTi3TrLOSSUI3tb12mYA",
+    image: "/portofolio/rumah-terapi.webp",
   },
   {
     id: 2,
-    title: "Tour / Travel?",
-    badge: "Punya Bisnis",
-    subtitle: "Website yang bikin calon tamu langsung booking",
-    views: "51,3K views",
-    url: "https://www.instagram.com/reel/Dd3EUUwoNH_/",
+    title: "Shanaya Sanctuary",
+    badge: "Varawebs",
+    subtitle: "Website villa & hotel",
+    url: "https://www.instagram.com/varawebs/",
     highlight: true,
-    image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuAp0mvY_vI9qA3zwh3U6xf9svlo3RNA-WXVE4lMjb2d1tQJuqWoFBfDxromXqd-jVvEGlA-ymMDTTQYlt1hyUeiNoxMopdt9GiiVtYMsBokSzEQtQql4jtgF0aJubvmM3WRdK1pkaCfIrrR-lVuNKQJgm_lLzbsY8XNDQpRMfVoqVmNoo0cTlXfslrV4EF0JigtqZ46A9iiSVCZs_Nun8R79ayo4xZ-n6hT0awmuw",
+    image: "/portofolio/shanaya-sanctuary.webp",
   },
   {
     id: 3,
-    title: "Koding Custom vs Template",
-    badge: "Booking Pasien Klinik",
-    subtitle: "Mana yang bikin web loading 1 detik?",
-    views: "1.842 views",
+    title: "Lumea Aesthetic Clinic",
+    badge: "Varawebs",
+    subtitle: "Website klinik estetika",
     url: "https://www.instagram.com/varawebs/",
     highlight: false,
-    image:
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuDVO-JdSd0YgH1pzBqTqOcaJ4EfvSSiCeQO8JSiZJOKMP0TDIR3DhAe6JBCrHmdREu1477HLi2-MR3CEDW5XPwIMrLDcPgjQAkC9af6_zI3UOXV3vCB9FOTMWpUpL0pyv3uz6psxpr8lw9oxTHiJ4iKHvseIZAc3M-EbUR1BmMmL6-FHloP3lamUeBZB5LFHtD_L8S8bTFJBt_pCXzbT0DKjuhJeh1h1q6lLvBWSA",
+    image: "/portofolio/lumea.webp",
   },
 ];
 
-export const ARTICLES_DATA = [
+export type ArticleSection = {
+  heading: string;
+  paragraphs: string[];
+};
+
+export type Article = {
+  slug: string;
+  date: string;
+  title: string;
+  excerpt: string;
+  gradient: string;
+  badge: string;
+  image: string;
+  sections: ArticleSection[];
+};
+
+export const ARTICLES_DATA: Article[] = [
   {
     slug: "instagram-atau-website-untuk-bisnis",
     date: "8 Oktober 2026",
-    title: "Sudah Punya Instagram, Masih Perlu Website? Ini Jawabannya Berdasarkan Data 2026",
-    excerpt: "Instagram bagus untuk menarik perhatian, tapi belum cukup untuk meyakinkan pembeli. Simak data 2026 soal jangkauan organik dan perilaku calon pelanggan.",
+    title: "Sudah Punya Instagram, Masih Perlu Website? Memahami Peran Keduanya",
+    excerpt: "Instagram membantu bisnis menjangkau audiens, sementara website menjadi pusat informasi yang lebih terstruktur. Pelajari kapan keduanya saling melengkapi.",
     gradient: "from-emerald-200 via-cyan-200 to-sky-400",
-    badge: "Villa Modern",
+    badge: "Strategi Digital",
+    image: "/portofolio/shanaya-sanctuary.webp",
+    sections: [
+      {
+        heading: "Instagram dan website punya peran berbeda",
+        paragraphs: [
+          "Instagram membantu bisnis ditemukan melalui konten dan interaksi sehari-hari. Namun, informasi penting seperti daftar layanan, harga, lokasi, dan cara memesan sering tersebar di bio, unggahan, sorotan, atau pesan langsung.",
+          "Website dapat menjadi pusat informasi yang lebih terstruktur. Pengunjung bisa membaca penawaran, melihat portofolio, memahami proses layanan, dan menghubungi bisnis dari satu tempat.",
+        ],
+      },
+      {
+        heading: "Kapan bisnis perlu memiliki website?",
+        paragraphs: [
+          "Website berguna ketika calon pelanggan sering menanyakan hal yang sama, membutuhkan informasi lengkap sebelum membeli, atau ingin membandingkan layanan. Halaman FAQ, katalog, profil perusahaan, dan formulir kontak membantu menjawab kebutuhan tersebut.",
+          "Website juga memberi bisnis alamat digital sendiri. Konten media sosial dapat berubah mengikuti platform, sedangkan informasi di website dikelola langsung oleh pemilik bisnis.",
+        ],
+      },
+      {
+        heading: "Hubungkan media sosial dengan website",
+        paragraphs: [
+          "Gunakan profil sosial untuk menarik perhatian, lalu arahkan pengunjung ke halaman website yang relevan. Tautan sebaiknya menuju halaman layanan atau produk tertentu, bukan hanya halaman utama yang membuat pengunjung mencari lagi.",
+          "Pastikan pesan, foto, nama layanan, dan informasi kontak konsisten di semua kanal. Tambahkan tombol WhatsApp atau formulir yang jelas agar langkah berikutnya mudah ditemukan.",
+        ],
+      },
+      {
+        heading: "Mulai dari kebutuhan yang paling penting",
+        paragraphs: [
+          "Bisnis tidak harus membangun banyak halaman sejak awal. Mulailah dari profil singkat, layanan utama, contoh pekerjaan, pertanyaan umum, dan cara menghubungi tim.",
+          "Tinjau pertanyaan pelanggan secara berkala. Informasi yang paling sering dicari dapat menjadi panduan untuk memperbaiki struktur dan isi website.",
+        ],
+      },
+    ],
   },
   {
     slug: "website-lambat-dan-penjualan",
     date: "8 Oktober 2026",
-    title: "Website Lambat Diam-diam Menggerus Penjualan: Ini Datanya dan Cara Mengeceknya",
-    excerpt: "Lebih dari separuh pengunjung HP pergi jika website butuh lebih dari 3 detik untuk terbuka. Simak data kecepatan website dan dampaknya ke penjualan.",
+    title: "Website Lambat dan Pengalaman Pengunjung: Cara Mengecek serta Memperbaikinya",
+    excerpt: "Kenali penyebab umum halaman lambat, cara mengukur performa, dan langkah optimasi yang dapat dilakukan secara bertahap.",
     gradient: "from-yellow-200 via-orange-400 to-red-600",
-    badge: "Memuat 4.8s...",
+    badge: "Performa Website",
+    image: "/portofolio/rumah-terapi.webp",
+    sections: [
+      {
+        heading: "Mengapa kecepatan website penting?",
+        paragraphs: [
+          "Pengunjung biasanya datang dengan tujuan tertentu: mencari informasi, membandingkan pilihan, atau melakukan pemesanan. Jika halaman terasa lambat, pengalaman tersebut terhambat sebelum mereka melihat penawaran bisnis.",
+          "Kecepatan bukan sekadar angka teknis. Halaman yang cepat dan stabil membuat konten lebih mudah dijelajahi, terutama pada ponsel dan jaringan yang tidak selalu konsisten.",
+        ],
+      },
+      {
+        heading: "Penyebab umum website lambat",
+        paragraphs: [
+          "Gambar berukuran besar sering menjadi penyebab utama. Foto yang tidak dikompres atau dikirim dalam ukuran jauh melebihi kebutuhan layar membuat browser mengunduh lebih banyak data.",
+          "Skrip pihak ketiga, font yang terlalu banyak, efek animasi berat, dan server yang lambat juga dapat menambah waktu muat. Periksa halaman nyata, bukan hanya halaman beranda, karena halaman berbeda dapat memiliki beban yang berbeda.",
+        ],
+      },
+      {
+        heading: "Cara mengecek performa",
+        paragraphs: [
+          "Mulai dengan membuka website dari ponsel dan jaringan seluler. Perhatikan apakah konten utama segera terlihat, tombol dapat digunakan, dan tata letak tidak berpindah-pindah saat aset dimuat.",
+          "Gunakan Lighthouse atau PageSpeed Insights untuk menemukan sumber masalah. Lihat metrik dan rekomendasi yang muncul sebagai petunjuk, lalu ulangi pengukuran setelah perubahan agar dampaknya dapat dibandingkan.",
+        ],
+      },
+      {
+        heading: "Urutan perbaikan yang praktis",
+        paragraphs: [
+          "Kompres gambar, pilih format yang sesuai, dan hindari memuat gambar besar sebelum dibutuhkan. Muat skrip eksternal hanya ketika fitur tersebut benar-benar diperlukan.",
+          "Setelah itu, periksa font, cache, dan respons server. Lakukan perubahan satu per satu supaya penyebab perbaikan dapat diketahui dan tampilan website tetap konsisten.",
+        ],
+      },
+    ],
   },
   {
     slug: "website-template-vs-custom-coding",
     date: "8 Oktober 2026",
-    title: "Website Template vs Full Custom Coding: Mana yang Lebih Menguntungkan untuk Bisnis Anda?",
-    excerpt: "Template terlihat lebih murah di awal, tapi bagaimana dengan kredibilitas, kecepatan, dan keamanan? Bandingkan berdasarkan data.",
+    title: "Website Template vs Custom Coding: Mana yang Sesuai untuk Bisnis Anda?",
+    excerpt: "Pahami perbedaan template dan custom coding serta cara memilih pendekatan sesuai kebutuhan, anggaran, dan rencana bisnis.",
     gradient: "from-indigo-900 via-slate-900 to-purple-900",
-    badge: "</> CUSTOM 99/100",
+    badge: "Custom Coding",
+    image: "/portofolio/voyagecorp.webp",
+    sections: [
+      {
+        heading: "Apa perbedaan template dan custom coding?",
+        paragraphs: [
+          "Website berbasis template menggunakan struktur dan komponen yang sudah tersedia. Pemilik bisnis menyesuaikan konten, warna, dan beberapa bagian tampilan agar sesuai dengan kebutuhan.",
+          "Custom coding membangun komponen dan alur sesuai kebutuhan proyek. Pendekatan ini memberi kendali lebih besar, tetapi memerlukan perencanaan, waktu pengerjaan, dan pemeliharaan yang sesuai.",
+        ],
+      },
+      {
+        heading: "Kapan template menjadi pilihan yang tepat?",
+        paragraphs: [
+          "Template dapat cocok untuk bisnis yang perlu hadir secara online dengan cepat, memiliki kebutuhan halaman yang umum, dan ingin mengelola konten sendiri dengan alur sederhana.",
+          "Sebelum memilih, periksa apakah template mendukung fitur yang benar-benar dibutuhkan, mudah digunakan di ponsel, dan tidak membawa banyak komponen yang tidak akan dipakai.",
+        ],
+      },
+      {
+        heading: "Kapan custom coding lebih sesuai?",
+        paragraphs: [
+          "Custom coding dapat dipertimbangkan ketika proses bisnis memiliki alur khusus, perlu integrasi dengan sistem lain, atau membutuhkan pengalaman yang tidak dapat dicapai dengan penyesuaian template biasa.",
+          "Nilai proyek dari keseluruhan kebutuhan: fungsi, kemudahan pengelolaan, performa, keamanan, serta siapa yang akan merawatnya setelah website diluncurkan.",
+        ],
+      },
+      {
+        heading: "Gunakan kebutuhan bisnis sebagai dasar keputusan",
+        paragraphs: [
+          "Buat daftar fitur wajib, batas anggaran, waktu peluncuran, dan sumber daya untuk pemeliharaan. Dengan daftar ini, perbandingan menjadi lebih terukur daripada hanya membandingkan biaya awal.",
+          "Apa pun pendekatannya, pastikan informasi mudah ditemukan, tampilan responsif, dan pengunjung dapat menyelesaikan tujuan utama tanpa langkah yang membingungkan.",
+        ],
+      },
+    ],
   },
 ];
 

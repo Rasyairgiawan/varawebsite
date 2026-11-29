@@ -1,3 +1,5 @@
+import Image from "next/image";
+import Link from "next/link";
 import InfiniteMarquee from "@/components/ui/InfiniteMarquee";
 import PricingSection from "@/components/ui/PricingSection";
 import ScrollReveal from "@/components/ui/ScrollReveal";
@@ -69,6 +71,9 @@ const HERO_PROJECTS = [
 
 const TOP_ROW_PROJECTS = HERO_PROJECTS.slice(0, 4);
 const BOTTOM_ROW_PROJECTS = HERO_PROJECTS.slice(4);
+const HOME_PORTFOLIO_PROJECTS = HERO_PROJECTS.filter(({ title }) =>
+  ["Shanaya Sanctuary", "Lumea Aesthetic Clinic", "Stuffsus"].includes(title),
+);
 
 function HeroProjectCard({ item }: { item: (typeof HERO_PROJECTS)[number] }) {
   return (
@@ -577,108 +582,47 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Project 2: Mandiri Banana Indonesia */}
-            <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-              <div className="bg-emerald-900 p-6 sm:p-8 flex items-center justify-center relative min-h-[220px] text-white">
-                <span className="absolute top-4 left-4 bg-slate-900/80 backdrop-blur text-[11px] font-semibold text-slate-100 px-3 py-1 rounded-full shadow-sm flex items-center gap-1.5">
-                  <span>▶</span> Tonton reel
-                </span>
-                <div className="w-full max-w-sm bg-emerald-950/90 rounded-lg shadow-lg border border-emerald-800/80 p-4 text-emerald-100">
-                  <span className="text-xs font-extrabold tracking-wide uppercase text-emerald-300">
-                    DARI HULU KE HILIR.
+            {HOME_PORTFOLIO_PROJECTS.map((project) => (
+              <div
+                key={project.title}
+                className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+              >
+                <div className="relative min-h-[240px] h-64 overflow-hidden bg-slate-900">
+                  <Image
+                    src={project.image}
+                    alt={`Tampilan proyek ${project.title}`}
+                    loading="lazy"
+                    className="h-full w-full object-cover"
+                    width={800}
+                    height={600}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent" />
+                  <span className="absolute top-4 left-4 bg-black/60 backdrop-blur text-[11px] font-semibold text-white px-3 py-1 rounded-full shadow-sm">
+                    Proyek Varawebs
                   </span>
-                  <p className="text-[10px] text-emerald-400 mt-1">
-                    Mandiri Banana Indonesia Agribusiness
-                  </p>
+                  <div className="absolute bottom-4 left-5 right-5 text-white">
+                    <h3 className="font-bold text-lg">{project.title}</h3>
+                    <p className="text-xs text-white/80">{project.category}</p>
+                  </div>
+                </div>
+                <div className="p-6 flex items-center justify-between">
+                  <div>
+                    <h3 className="font-bold text-slate-900 text-base">
+                      {project.title}
+                    </h3>
+                    <p className="text-xs text-slate-500">
+                      {project.category}
+                    </p>
+                  </div>
+                  <a
+                    className="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1"
+                    href="/portofolio/"
+                  >
+                    Lihat Detail ↗
+                  </a>
                 </div>
               </div>
-              <div className="p-6 flex items-center justify-between">
-                <div>
-                  <h3 className="font-bold text-slate-900 text-base">
-                    Mandiri Banana Indonesia
-                  </h3>
-                  <p className="text-xs text-slate-500">
-                    Agribisnis / Pertanian
-                  </p>
-                </div>
-                <a
-                  className="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1"
-                  href="https://mandiribananaindonesia.com/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Live Preview ↗
-                </a>
-              </div>
-            </div>
-
-            {/* Project 3: N1STORE */}
-            <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-              <div className="bg-slate-950 p-6 sm:p-8 flex items-center justify-center relative min-h-[220px] text-white">
-                <span className="absolute top-4 left-4 bg-slate-800/80 backdrop-blur text-[11px] font-semibold text-slate-100 px-3 py-1 rounded-full shadow-sm flex items-center gap-1.5">
-                  <span>▶</span> Tonton reel
-                </span>
-                <div className="w-full max-w-sm bg-slate-900 rounded-lg shadow-lg border border-slate-800 p-4 text-center">
-                  <span className="text-xs font-extrabold tracking-wide uppercase text-yellow-400">
-                    DARI KLIK KE DIAMOND.
-                  </span>
-                  <p className="text-[10px] text-slate-400 mt-1">
-                    Platform Top Up Game Instant 24/7
-                  </p>
-                </div>
-              </div>
-              <div className="p-6 flex items-center justify-between">
-                <div>
-                  <h3 className="font-bold text-slate-900 text-base">
-                    N1STORE
-                  </h3>
-                  <p className="text-xs text-slate-500">
-                    Top Up Game / Produk Digital
-                  </p>
-                </div>
-                <a
-                  className="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1"
-                  href="https://n1store.store/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Live Preview ↗
-                </a>
-              </div>
-            </div>
-
-            {/* Project 4: Kofind Coffee Co. */}
-            <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-              <div className="bg-stone-900 p-6 sm:p-8 flex items-center justify-center relative min-h-[220px] text-white">
-                <span className="absolute top-4 left-4 bg-stone-800/80 backdrop-blur text-[11px] font-semibold text-stone-200 px-3 py-1 rounded-full shadow-sm flex items-center gap-1.5">
-                  <span>▶</span> Tonton reel
-                </span>
-                <div className="w-full max-w-sm bg-stone-950 rounded-lg shadow-lg border border-stone-800 p-4">
-                  <span className="text-xs font-extrabold tracking-wide uppercase text-amber-200">
-                    DARI ROASTERY KE RUMAHMU.
-                  </span>
-                  <p className="text-[10px] text-stone-400 mt-1">
-                    Kofind Coffee Co. Specialty Beans
-                  </p>
-                </div>
-              </div>
-              <div className="p-6 flex items-center justify-between">
-                <div>
-                  <h3 className="font-bold text-slate-900 text-base">
-                    Kofind Coffee Co.
-                  </h3>
-                  <p className="text-xs text-slate-500">E-commerce / Coffee</p>
-                </div>
-                <a
-                  className="text-xs font-bold text-blue-600 hover:text-blue-800 flex items-center gap-1"
-                  href="https://kofindcoffee.com/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Live Preview ↗
-                </a>
-              </div>
-            </div>
+            ))}
           </div>
 
           <div className="text-center">
@@ -860,9 +804,9 @@ export default function HomePage() {
                 </div>
                 <div className="aspect-[16/10] bg-slate-200 relative overflow-hidden group">
                   <img
-                    alt="Meeting Offline Dokumentasi"
+                    alt="Seseorang bekerja di depan laptop dalam sesi diskusi"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ4pJvJMJ6YHWQwboalDsVkdFnm1Ltn6AdO06bL2GCKatNwAr-BKby4FYM3toRNCK-NP4hysgm00DwNeB6GcRk9RCP8NLyEdYTPquuH0Vktx95HegVuqbmbltmAWUtqs4OgbXTROL5qugSTTu3wgF7GHfs04VNp9yv5sWdM7zg3x1NAVgf-GLMgccAuBDgTybguZun97Go1c7_nIyItvW80Z2K-AHlA5dNK2OQNA"
+                    src="/meetingonline.jpeg"
                   />
                 </div>
                 <div className="p-5">
@@ -955,12 +899,12 @@ export default function HomePage() {
               </p>
             </div>
             <div className="mt-4 sm:mt-0">
-              <a
+              <Link
                 className="text-xs font-bold text-blue-600 hover:text-blue-700"
                 href="/artikel/"
               >
                 Lihat semua artikel →
-              </a>
+              </Link>
             </div>
           </div>
 
@@ -969,10 +913,12 @@ export default function HomePage() {
             <article className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
               <div>
                 <div className="aspect-[16/9] bg-slate-100 overflow-hidden">
-                  <img
-                    alt="Instagram vs Website"
+                  <Image
+                    alt="Website Shanaya Sanctuary"
                     className="w-full h-full object-cover"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-Uz0-Jr13vwUYS_30t_cOwu0s9FdkGoF1XcbRKoTNt35o9K-rlfs5AdL_3L6GYSn_6XLpB5G1LAItiCHcQoxIzc8szVBDLlyZHmifhGw4wweKB5eMxXQ1xlwXG0kHM3H-gX3pfOrRU4kyIM_RW9bJ_cCm1JGky_sEJOw6tZbWRpqoefae7nFX5z8PZbo1ZDRb2AErHT6NRlguONO0fvdkT7EDVDLqZBuMfRCW4Q"
+                    src="/portofolio/shanaya-sanctuary.webp"
+                    width={800}
+                    height={450}
                   />
                 </div>
                 <div className="p-6">
@@ -980,28 +926,28 @@ export default function HomePage() {
                     8 Oktober 2026
                   </span>
                   <h3 className="font-bold text-base text-slate-900 mb-2 leading-snug">
-                    <a
+                    <Link
                       className="hover:text-blue-600 transition"
-                      href="/artikel/"
+                      href="/artikel/instagram-atau-website-untuk-bisnis/"
                     >
-                      Sudah Punya Instagram, Masih Perlu Website? Ini Jawabannya
-                      Berdasarkan Data 2026
-                    </a>
+                      Sudah Punya Instagram, Masih Perlu Website? Memahami
+                      Peran Keduanya
+                    </Link>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Instagram bagus untuk menarik perhatian, tapi belum cukup
-                    untuk meyakinkan pembeli. Simak data 2026 soal jangkauan
-                    organik dan perilaku calon pelanggan sebelum membeli.
+                    Instagram membantu bisnis menjangkau audiens, sementara
+                    website menjadi pusat informasi yang lebih terstruktur.
+                    Pelajari kapan keduanya saling melengkapi.
                   </p>
                 </div>
               </div>
               <div className="px-6 pb-6 pt-0">
-                <a
+                <Link
                   className="text-xs font-bold text-blue-600 hover:text-blue-800"
-                  href="/artikel/"
+                  href="/artikel/instagram-atau-website-untuk-bisnis/"
                 >
                   Baca selengkapnya →
-                </a>
+                </Link>
               </div>
             </article>
 
@@ -1009,10 +955,12 @@ export default function HomePage() {
             <article className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
               <div>
                 <div className="aspect-[16/9] bg-slate-100 overflow-hidden">
-                  <img
-                    alt="Kecepatan Website"
+                  <Image
+                    alt="Website Rumah Terapi"
                     className="w-full h-full object-cover"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHf9JvsuZNnnFFay3h2Cob6O9PMz07dZkbnZcP8rRQ-ueInHp9bOoKMETzX0ZK39Fi9PhBBnMF1rZStBteGHEBuU0_QgVYooraLBdyLyNUjf5z7R8iC0rm5FyMdxvsPfkODM84U0XyVi18sKBuCZNXehF91-ZuP0jid4OQWZFuF97Kc6SAvFRRECr7Dj2eCQ2ZN4cylbPstQ0ZFG8W9Sf6mUn635C4toKT8fcnPA"
+                    src="/portofolio/rumah-terapi.webp"
+                    width={800}
+                    height={450}
                   />
                 </div>
                 <div className="p-6">
@@ -1020,28 +968,28 @@ export default function HomePage() {
                     8 Oktober 2026
                   </span>
                   <h3 className="font-bold text-base text-slate-900 mb-2 leading-snug">
-                    <a
+                    <Link
                       className="hover:text-blue-600 transition"
-                      href="/artikel/"
+                      href="/artikel/website-lambat-dan-penjualan/"
                     >
-                      Website Lambat Diam-diam Menggerus Penjualan: Ini Datanya
-                      dan Cara Mengeceknya
-                    </a>
+                      Website Lambat dan Pengalaman Pengunjung: Cara Mengecek
+                      serta Memperbaikinya
+                    </Link>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Lebih dari separuh pengunjung HP pergi jika website butuh
-                    lebih dari 3 detik untuk terbuka. Simak data kecepatan
-                    website, dampaknya ke penjualan, dan cara cek gratis.
+                    Kenali penyebab umum halaman lambat, cara mengukur
+                    performa, dan langkah optimasi yang dapat dilakukan secara
+                    bertahap.
                   </p>
                 </div>
               </div>
               <div className="px-6 pb-6 pt-0">
-                <a
+                <Link
                   className="text-xs font-bold text-blue-600 hover:text-blue-800"
-                  href="/artikel/"
+                  href="/artikel/website-lambat-dan-penjualan/"
                 >
                   Baca selengkapnya →
-                </a>
+                </Link>
               </div>
             </article>
 
@@ -1049,10 +997,12 @@ export default function HomePage() {
             <article className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
               <div>
                 <div className="aspect-[16/9] bg-slate-100 overflow-hidden">
-                  <img
-                    alt="Template vs Custom Code"
+                  <Image
+                    alt="Aplikasi web VoyageCorp"
                     className="w-full h-full object-cover"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxUDH9WK8LoeOoI0E6Pz8fpjiNO3NwiJUrk8WVb3J6d4_oxgrfBO4PuLmXjMq8TN0TYFzBxDBwjuAxlcYyW6al4U5-Pqk8N77PLFTl55IPDfAIQ5IgVYuTdPsy4hHJqYiI4Fvs8qC2Mnorpl6BY2SKVZrTwxQPQPVB411IUpYd8S4o8mUi09qoQABcKnUslltQMEC_ovcAZHn9y-NCMMtO5c7lcTSTNkz6hosb1Q"
+                    src="/portofolio/voyagecorp.webp"
+                    width={800}
+                    height={450}
                   />
                 </div>
                 <div className="p-6">
@@ -1060,39 +1010,39 @@ export default function HomePage() {
                     8 Oktober 2026
                   </span>
                   <h3 className="font-bold text-base text-slate-900 mb-2 leading-snug">
-                    <a
+                    <Link
                       className="hover:text-blue-600 transition"
-                      href="/artikel/"
+                      href="/artikel/website-template-vs-custom-coding/"
                     >
-                      Website Template vs Full Custom Coding: Mana yang Lebih
-                      Menguntungkan untuk Bisnis Anda?
-                    </a>
+                      Website Template vs Custom Coding: Mana yang Sesuai untuk
+                      Bisnis Anda?
+                    </Link>
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Template terlihat lebih murah di awal, tapi bagaimana dengan
-                    kredibilitas, kecepatan, dan keamanan? Bandingkan website
-                    template dan custom coding berdasarkan data.
+                    Pahami perbedaan template dan custom coding serta cara
+                    memilih pendekatan sesuai kebutuhan, anggaran, dan rencana
+                    bisnis.
                   </p>
                 </div>
               </div>
               <div className="px-6 pb-6 pt-0">
-                <a
+                <Link
                   className="text-xs font-bold text-blue-600 hover:text-blue-800"
-                  href="/artikel/"
+                  href="/artikel/website-template-vs-custom-coding/"
                 >
                   Baca selengkapnya →
-                </a>
+                </Link>
               </div>
             </article>
           </div>
 
           <div className="text-center">
-            <a
+            <Link
               className="text-xs font-bold text-blue-600 hover:underline"
               href="/artikel/"
             >
               Lihat semua artikel →
-            </a>
+            </Link>
           </div>
         </ScrollReveal>
       </section>

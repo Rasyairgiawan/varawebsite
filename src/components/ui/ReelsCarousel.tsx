@@ -56,7 +56,7 @@ export default function ReelsCarousel() {
 
                 <div className="relative z-10 flex items-center justify-between">
                   <span className="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-[11px] font-mono font-semibold flex items-center gap-1.5">
-                    <span>👁️</span> {reel.views}
+                    <span>✦</span> Proyek Varawebs
                   </span>
                   <span className="w-8 h-8 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-xs">
                     ▶

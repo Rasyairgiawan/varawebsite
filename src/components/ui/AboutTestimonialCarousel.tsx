@@ -1,51 +1,17 @@
 "use client";
 
+import Image from "next/image";
 import React, { useState, useCallback, useRef } from "react";
+import { PORTFOLIO_ITEMS } from "@/data/siteData";
 
-const CHAT_SCREENSHOTS = [
-  {
-    id: 1,
-    clientName: "Alwi Abdul - W...",
-    nominal: "Rp 2.100.000",
-    pesanKlien: "Oke terima kasih kak, nanti untuk foto dan akses emailnya boleh segera diinfokan yaa kak 🙏",
-    image: "/testimoni/chat-1.webp",
-  },
-  {
-    id: 2,
-    clientName: "Renata Tour Kei",
-    nominal: "Rp 2.900.000",
-    pesanKlien: "Mas, websitenya udah dicek sama bos. Responnya mantap banget, loadingnya cepet banget 👍",
-    image: "/testimoni/chat-2.webp",
-  },
-  {
-    id: 3,
-    clientName: "Mandiri Banana",
-    nominal: "Rp 4.200.000",
-    pesanKlien: "Skor PageSpeed tembus 95+ di HP! Tampilan katalog pisangnya juga rapi banget, makasih Varawebs 🔥",
-    image: "/testimoni/chat-3.webp",
-  },
-  {
-    id: 4,
-    clientName: "Kofind Coffee",
-    nominal: "Rp 2.900.000",
-    pesanKlien: "Habis training kemarin admin toko langsung lancar update produk kopi baru sendiri. Mantap!",
-    image: "/testimoni/chat-4.webp",
-  },
-  {
-    id: 5,
-    clientName: "Lumea Clinic",
-    nominal: "Rp 3.500.000",
-    pesanKlien: "Pasien sekarang jauh lebih gampang reservasi jadwal dokter lewat web. Sangat terbantu!",
-    image: "/testimoni/chat-5.webp",
-  },
-];
+const PROJECT_PREVIEWS = PORTFOLIO_ITEMS.slice(0, 5);
 
 export default function AboutTestimonialCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [dragOffset, setDragOffset] = useState(0);
   const [isDraggingState, setIsDraggingState] = useState(false);
   
-  const total = CHAT_SCREENSHOTS.length;
+  const total = PROJECT_PREVIEWS.length;
   const dragStartX = useRef<number | null>(null);
   const dragOffsetRef = useRef(0);
   const isDragging = useRef(false);
@@ -119,7 +85,7 @@ export default function AboutTestimonialCarousel() {
       <button
         type="button"
         onClick={handlePrev}
-        aria-label="Testimoni Sebelumnya"
+        aria-label="Proyek Sebelumnya"
         className="absolute left-[-20px] sm:left-[-10px] top-[260px] sm:top-[280px] -translate-y-1/2 z-[60] flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-xl transition-transform hover:scale-110 hover:bg-slate-50 active:scale-95"
       >
         <i className="fa-solid fa-chevron-left text-xs"></i>
@@ -133,7 +99,7 @@ export default function AboutTestimonialCarousel() {
         onPointerUp={finishPointer}
         onPointerCancel={finishPointer}
       >
-        {CHAT_SCREENSHOTS.map((item, index) => {
+        {PROJECT_PREVIEWS.map((item, index) => {
           const offset = getRelativeOffset(index);
           const isCenter = offset === 0;
           const isLeft = offset === -1;
@@ -181,86 +147,34 @@ export default function AboutTestimonialCarousel() {
 
               {/* Layar HP */}
               <div className="relative flex h-full w-full flex-col justify-between overflow-hidden rounded-[32px] bg-[#0b141a] font-sans text-white">
-                <img
+                <Image
                   src={item.image}
-                  alt={`Testimoni ${item.clientName}`}
+                  alt={`Tampilan proyek ${item.title}`}
                   draggable={false}
-                  className="pointer-events-none absolute inset-0 z-30 h-full w-full object-cover"
-                  onError={(event) => {
-                    event.currentTarget.style.display = "none";
-                  }}
+                  fill
+                  sizes="(max-width: 640px) 255px, 270px"
+                  className="pointer-events-none object-cover"
                 />
-
-                <div className="z-10 flex items-center justify-between border-b border-slate-800 bg-[#1f2c34] px-3 pb-2.5 pt-7 text-white">
-                  <div className="flex min-w-0 items-center gap-2">
-                    <i className="fa-solid fa-arrow-left text-xs text-slate-300"></i>
-                    <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-700 text-[10px] font-bold">
-                      {item.clientName.slice(0, 2).toUpperCase()}
-                    </div>
-                    <span className="truncate text-[11px] font-semibold">
-                      {item.clientName}
-                    </span>
-                  </div>
-                  <div className="flex shrink-0 items-center gap-3 text-xs text-slate-300">
-                    <i className="fa-solid fa-video"></i>
-                    <i className="fa-solid fa-phone"></i>
-                    <i className="fa-solid fa-ellipsis-vertical"></i>
-                  </div>
+                <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-transparent to-slate-950/80" />
+                <div className="relative z-10 flex items-center gap-2 border-b border-white/15 bg-slate-950/30 px-3 pb-2.5 pt-7 text-white">
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-600 text-[10px]">
+                    {item.icon}
+                  </span>
+                  <span className="truncate text-[11px] font-semibold">
+                    {item.title}
+                  </span>
                 </div>
-
-                <div className="relative z-10 flex flex-1 flex-col justify-center space-y-2.5 overflow-hidden p-3 text-[10px] leading-snug">
-                  <div className="pointer-events-none absolute inset-0 z-20 flex items-center justify-center opacity-15">
-                    <span className="rotate-90 whitespace-nowrap text-3xl font-black tracking-widest text-cyan-400">
-                      Varawebs
-                    </span>
-                  </div>
-
-                  <div className="ml-auto max-w-[85%] rounded-xl rounded-tr-none bg-[#005c4b] p-2.5 text-slate-100 shadow">
-                    Bukti transfer ke kontak kami ya. Ini sangat membantu kami untuk memverifikasi transaksi dan segera memproses pesanan kakak.
-                    <div className="mt-1 text-right text-[8px] text-emerald-200/70">
-                      11.40 ✓✓
-                    </div>
-                  </div>
-
-                  <div className="max-w-[82%] self-start rounded-xl border border-slate-200 bg-white p-2.5 text-slate-800 shadow-md">
-                    <div className="rounded-lg border border-slate-100 bg-slate-50 p-3 text-center">
-                      <div className="mx-auto mb-1.5 flex h-6 w-6 items-center justify-center rounded-full bg-blue-600 text-[10px] text-white">
-                        ✓
-                      </div>
-                      <div className="text-[9px] font-bold text-slate-700">
-                        Pembayaran Berhasil
-                      </div>
-                      <div className="mt-0.5 text-[11px] font-extrabold text-blue-600">
-                        {item.nominal}
-                      </div>
-                    </div>
-                    <div className="mt-1 text-right text-[8px] text-slate-400">
-                      11.42
-                    </div>
-                  </div>
-
-                  <div className="ml-auto max-w-[85%] rounded-xl rounded-tr-none bg-[#005c4b] p-2.5 text-slate-100 shadow">
-                    {item.pesanKlien}
-                    <div className="mt-1 text-right text-[8px] text-emerald-200/70">
-                      11.45 ✓✓
-                    </div>
-                  </div>
+                <div className="relative z-10 mt-auto p-4 text-white">
+                  <p className="text-[9px] font-bold uppercase tracking-wider text-blue-200">
+                    {item.category}
+                  </p>
+                  <p className="mt-1 text-[11px] leading-relaxed text-white/90">
+                    {item.desc}
+                  </p>
                 </div>
-
-                <div className="z-10 flex items-center gap-2 bg-[#0b141a] px-2.5 py-2">
-                  <div className="flex flex-1 items-center justify-between rounded-full bg-[#1f2c34] px-3 py-1.5 text-[10px] text-slate-400">
-                    <div className="flex items-center gap-1.5">
-                      <i className="fa-brands fa-instagram text-xs"></i>
-                      <span>@varawebs</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <i className="fa-solid fa-paperclip"></i>
-                      <i className="fa-solid fa-camera"></i>
-                    </div>
-                  </div>
-                  <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#00a884] text-[10px] text-white">
-                    <i className="fa-solid fa-paper-plane"></i>
-                  </div>
+                <div className="relative z-10 flex items-center gap-2 bg-slate-950/50 px-3 py-2 text-[10px] text-white/80">
+                  <i className="fa-solid fa-globe"></i>
+                  <span>varawebs.com</span>
                 </div>
               </div>
 
@@ -279,7 +193,7 @@ export default function AboutTestimonialCarousel() {
       <button
         type="button"
         onClick={handleNext}
-        aria-label="Testimoni Selanjutnya"
+        aria-label="Proyek Selanjutnya"
         className="absolute right-[-20px] sm:right-[-10px] top-[260px] sm:top-[280px] -translate-y-1/2 z-[60] flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-xl transition-transform hover:scale-110 hover:bg-slate-50 active:scale-95"
       >
         <i className="fa-solid fa-chevron-right text-xs"></i>
@@ -287,7 +201,7 @@ export default function AboutTestimonialCarousel() {
 
       {/* Pagination Dots */}
       <div className="mt-4 flex items-center justify-center gap-2 relative z-50">
-        {CHAT_SCREENSHOTS.map((_, index) => (
+        {PROJECT_PREVIEWS.map((_, index) => (
           <button
             key={index}
             type="button"

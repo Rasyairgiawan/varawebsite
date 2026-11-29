@@ -1,5 +1,5 @@
+import Link from "next/link";
 import ScrollReveal from "@/components/ui/ScrollReveal";
-import CountUpNumber from "@/components/ui/CountUpNumber";
 import SectionBadge from "@/components/ui/SectionBadge";
 
 export default function ArticlesPage() {
@@ -43,7 +43,7 @@ export default function ArticlesPage() {
                     </div>
                     <div className="bg-slate-100 rounded p-1.5 text-center">
                       <div className="h-10 bg-emerald-50 rounded flex items-center justify-center text-xs text-emerald-700 font-bold">
-                        <i className="fa-solid fa-hotel mr-1 text-emerald-500"></i> Villa Modern
+                        <i className="fa-solid fa-globe mr-1 text-emerald-500"></i> Instagram + Website
                       </div>
                       <div className="grid grid-cols-3 gap-1 mt-1">
                         <div className="h-4 bg-slate-200 rounded"></div>
@@ -76,15 +76,17 @@ export default function ArticlesPage() {
             <div className="p-6 sm:p-7 flex flex-col flex-1">
               <time className="text-xs font-medium text-slate-500 mb-3 block" dateTime="2026-10-08">8 Oktober 2026</time>
               <h2 className="text-lg sm:text-xl font-bold text-[#091534] leading-snug mb-3 group-hover:text-blue-600 transition-colors">
-                Sudah Punya Instagram, Masih Perlu Website? Ini Jawabannya Berdasarkan Data 2026
+                <Link href="/artikel/instagram-atau-website-untuk-bisnis/">
+                  Sudah Punya Instagram, Masih Perlu Website? Memahami Peran Keduanya
+                </Link>
               </h2>
               <p className="text-slate-600 text-sm leading-relaxed mb-6 flex-1">
-                Instagram bagus untuk menarik perhatian, tapi belum cukup untuk meyakinkan pembeli. Simak data 2026 soal jangkauan organik dan perilaku calon pelanggan sebelum membeli.
+                Instagram membantu bisnis menjangkau audiens, sementara website menjadi pusat informasi yang lebih terstruktur. Pelajari kapan keduanya saling melengkapi.
               </p>
               <div>
-                <a className="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 group-hover:translate-x-1 transition-transform" href="#">
+                <Link className="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 group-hover:translate-x-1 transition-transform" href="/artikel/instagram-atau-website-untuk-bisnis/">
                   Baca selengkapnya →
-                </a>
+                </Link>
               </div>
             </div>
           </article>
@@ -101,7 +103,7 @@ export default function ArticlesPage() {
                       <div className="w-full bg-slate-200 rounded-full h-2 overflow-hidden">
                         <div className="bg-orange-500 h-full w-2/3"></div>
                       </div>
-                      <span className="text-[9px] font-bold text-orange-600 mt-1">Memuat 4.8s...</span>
+                      <span className="text-[9px] font-bold text-orange-600 mt-1">Performa Web</span>
                     </div>
                   </div>
                   <div className="absolute -left-1 text-amber-200/90 text-4xl transform -rotate-12">
@@ -111,11 +113,10 @@ export default function ArticlesPage() {
                     <i className="fa-solid fa-stopwatch"></i>
                   </div>
                   <div className="absolute top-2 left-6 bg-black/40 backdrop-blur-sm text-white px-2 py-0.5 rounded-full text-[9px] flex items-center">
-                    <i className="fa-solid fa-person-walking-arrow-right mr-1"></i>{" "}
-                    <CountUpNumber end={53} prefix="-" suffix="% User" />
+                    <i className="fa-solid fa-mobile-screen mr-1"></i> Mobile-first
                   </div>
                   <div className="absolute bottom-2 right-4 bg-red-950/40 backdrop-blur-sm text-red-200 px-2 py-0.5 rounded-full text-[9px] font-bold">
-                    Bounce Rate ↑
+                    Pengalaman lebih baik
                   </div>
                 </div>
               </div>
@@ -123,15 +124,17 @@ export default function ArticlesPage() {
             <div className="p-6 sm:p-7 flex flex-col flex-1">
               <time className="text-xs font-medium text-slate-500 mb-3 block" dateTime="2026-10-08">8 Oktober 2026</time>
               <h2 className="text-lg sm:text-xl font-bold text-[#091534] leading-snug mb-3 group-hover:text-blue-600 transition-colors">
-                Website Lambat Diam-diam Menggerus Penjualan: Ini Datanya dan Cara Mengeceknya
+                <Link href="/artikel/website-lambat-dan-penjualan/">
+                  Website Lambat dan Pengalaman Pengunjung: Cara Mengecek serta Memperbaikinya
+                </Link>
               </h2>
               <p className="text-slate-600 text-sm leading-relaxed mb-6 flex-1">
-                Lebih dari separuh pengunjung HP pergi jika website butuh lebih dari 3 detik untuk terbuka. Simak data kecepatan website, dampaknya ke penjualan, dan cara cek gratis.
+                Kenali penyebab umum halaman lambat, cara mengukur performa, dan langkah optimasi yang dapat dilakukan secara bertahap.
               </p>
               <div>
-                <a className="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 group-hover:translate-x-1 transition-transform" href="#">
+                <Link className="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 group-hover:translate-x-1 transition-transform" href="/artikel/website-lambat-dan-penjualan/">
                   Baca selengkapnya →
-                </a>
+                </Link>
               </div>
             </div>
           </article>
@@ -150,7 +153,7 @@ export default function ArticlesPage() {
                     <div className="bg-slate-950/80 rounded-lg p-2 w-full text-center border border-indigo-500/30">
                       <div className="text-[10px] text-purple-300 font-mono font-bold">&lt;/&gt; CUSTOM</div>
                       <div className="text-[8px] text-emerald-400 font-mono mt-0.5">
-                        Speed: <CountUpNumber end={99} />/100
+                        Responsif sesuai kebutuhan
                       </div>
                     </div>
                   </div>
@@ -164,15 +167,17 @@ export default function ArticlesPage() {
             <div className="p-6 sm:p-7 flex flex-col flex-1">
               <time className="text-xs font-medium text-slate-500 mb-3 block" dateTime="2026-10-08">8 Oktober 2026</time>
               <h2 className="text-lg sm:text-xl font-bold text-[#091534] leading-snug mb-3 group-hover:text-blue-600 transition-colors">
-                Website Template vs Full Custom Coding: Mana yang Lebih Menguntungkan untuk Bisnis Anda?
+                <Link href="/artikel/website-template-vs-custom-coding/">
+                  Website Template vs Custom Coding: Mana yang Sesuai untuk Bisnis Anda?
+                </Link>
               </h2>
               <p className="text-slate-600 text-sm leading-relaxed mb-6 flex-1">
-                Template terlihat lebih murah di awal, tapi bagaimana dengan kredibilitas, kecepatan, dan keamanan? Bandingkan website template dan custom coding berdasarkan data.
+                Pahami perbedaan template dan custom coding serta cara memilih pendekatan sesuai kebutuhan, anggaran, dan rencana bisnis.
               </p>
               <div>
-                <a className="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 group-hover:translate-x-1 transition-transform" href="#">
+                <Link className="inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 group-hover:translate-x-1 transition-transform" href="/artikel/website-template-vs-custom-coding/">
                   Baca selengkapnya →
-                </a>
+                </Link>
               </div>
             </div>
           </article>

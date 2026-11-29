@@ -477,20 +477,24 @@ export default function AboutPage() {
                 </p>
                 <div className="grid grid-cols-2 gap-3">
                   <img
-                    alt="Meeting Offline 1"
+                    alt="Seseorang bekerja di depan laptop dalam sesi diskusi"
                     className="col-span-2 rounded-xl h-44 w-full object-cover"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdHO9y7fwdwjypJ9sUWOePAAi-6OVWeTODTMwJPRvl4whX_L5_Xtm6QRXvdS8o3X2TTgfozBUKd9TIw450CujXOuHwuxYintZRuBL5_rhswelTNaqQb4JOUExv8bCDVksv6kWM0vbDgfq9SfZjuxdEuL-apdS9ZxnDTJW3PXgok0V9-pi8kHatATVFtzSicjV51foDtl0lFGp0BgB26ACZQqWeBfgW6-e3fjhONQ"
+                    src="/meetingonline.jpeg"
                   />
-                  <img
-                    alt="Meeting Offline 2"
-                    className="rounded-xl h-28 w-full object-cover"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxj3oOjBRwZU0KHZiRtlYbpdYKcnEt0V8XVysVK4kVH5frr6RPlne6dndnKMpzdrI9JTJ90NbDcBHnbhy9-cfa2E49PpnjPaPDrWgJxLK13YUfFhKR7GYCNyVktvyGAu_qUApVFS5AwKre8JPdcZyA-CMeiZOOm_OE3lwDvKDnRuJ9vLs0QZSl-D3QXWHIHyZuBlzCvhytDd8NlLEDjulFw7U1bldo2ngTA0dBoA"
-                  />
-                  <img
-                    alt="Meeting Offline 3"
-                    className="rounded-xl h-28 w-full object-cover"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnviqNoMnb-tIk9rXlD-Ijl1-t-jyUMsIESNUVTUxeFagTc1xL0Hx1egxpE-QI0hYCR6b9gFSkOyXsm7Ja8TE3UTWuR3SFGBqQadx9SF-4HTUF4fOaSxQnH3loPXCAp5zi4FoKNB0eWMJgn0YgfQmqbCISj7JG2ivWn0KbcdspJ9wvDKSrw-79iX2P8vxQHvLohoreHiIaQuIsb209-0vxJqFRUwpoWlIrwhL8Sw"
-                  />
+                  <div
+                    role="img"
+                    aria-label="Ilustrasi diskusi kebutuhan proyek"
+                    className="flex h-28 items-center justify-center rounded-xl bg-blue-50 text-blue-600"
+                  >
+                    <i className="fa-solid fa-comments text-2xl"></i>
+                  </div>
+                  <div
+                    role="img"
+                    aria-label="Ilustrasi perencanaan website"
+                    className="flex h-28 items-center justify-center rounded-xl bg-slate-100 text-slate-600"
+                  >
+                    <i className="fa-solid fa-laptop-code text-2xl"></i>
+                  </div>
                 </div>
               </div>
             </div>
@@ -567,10 +571,10 @@ export default function AboutPage() {
       </section>
       {/* END: MeetingSection */}
 
-      {/* 8. BEGIN: TestimonialSection */}
+      {/* 8. BEGIN: ProjectHighlightsSection */}
       <section
         className="py-20 bg-white overflow-hidden"
-        data-purpose="testimoni"
+        data-purpose="project-highlights"
       >
         <ScrollReveal
           direction="up"
@@ -578,13 +582,13 @@ export default function AboutPage() {
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5 space-y-5">
-              <SectionBadge>TESTIMONI</SectionBadge>
+              <SectionBadge>PROYEK PILIHAN</SectionBadge>
               <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-extrabold text-[#091534] tracking-[-0.01em] leading-[1.1]">
-                Apa kata klien yang pernah kami bantu?
+                Proyek nyata yang kami bantu wujudkan.
               </h2>
               <p className="text-slate-600 text-[16px] sm:text-[17px] font-medium leading-[1.6]">
-                Percakapan nyata dari klien yang kami dampingi — dari proses
-                pengerjaan, revisi, sampai website mereka resmi live.
+                Lihat beberapa website dan aplikasi yang dirancang sesuai
+                kebutuhan masing-masing proyek.
               </p>
               <div className="pt-2">
                 <a
@@ -604,7 +608,7 @@ export default function AboutPage() {
           </div>
         </ScrollReveal>
       </section>
-      {/* END: TestimonialSection */}
+      {/* END: ProjectHighlightsSection */}
 
       {/* 9. BEGIN: OfficeLocationSection */}
       <section
