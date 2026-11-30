@@ -16,6 +16,7 @@ const HERO_PROJECTS = [
     title: "Shanaya Sanctuary",
     category: "Website Villa & Hotel",
     image: "/portofolio/shanaya-sanctuary.webp",
+    video: "/vidio/shanayaresort.mp4",
   },
   {
     title: "Jurnal Mengajar",
@@ -41,6 +42,7 @@ const HERO_PROJECTS = [
     title: "SIT Tunas Cendekia",
     category: "PPDB Online · Website Sekolah",
     image: "/portofolio/scholl.png",
+    video: "/vidio/smartshcool.mp4",
   },
   {
     title: "Stuffsus",
@@ -72,7 +74,7 @@ const HERO_PROJECTS = [
 const TOP_ROW_PROJECTS = HERO_PROJECTS.slice(0, 4);
 const BOTTOM_ROW_PROJECTS = HERO_PROJECTS.slice(4);
 const HOME_PORTFOLIO_PROJECTS = HERO_PROJECTS.filter(({ title }) =>
-  ["Shanaya Sanctuary", "Lumea Aesthetic Clinic", "Stuffsus"].includes(title),
+  ["Shanaya Sanctuary", "Lumea Aesthetic Clinic", "SIT Tunas Cendekia"].includes(title),
 );
 
 function HeroProjectCard({ item }: { item: (typeof HERO_PROJECTS)[number] }) {
@@ -588,17 +590,29 @@ export default function HomePage() {
                 className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
               >
                 <div className="relative min-h-[240px] h-64 overflow-hidden bg-slate-900">
-                  <Image
-                    src={project.image}
-                    alt={`Tampilan proyek ${project.title}`}
-                    loading="lazy"
-                    className="h-full w-full object-cover"
-                    width={800}
-                    height={600}
-                  />
+                  {project.video ? (
+                    <video
+                      src={project.video}
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      aria-label={`Preview video ${project.title}`}
+                      className="h-full w-full object-cover"
+                    />
+                  ) : (
+                    <Image
+                      src={project.image}
+                      alt={`Tampilan proyek ${project.title}`}
+                      loading="lazy"
+                      className="h-full w-full object-cover"
+                      width={800}
+                      height={600}
+                    />
+                  )}
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent" />
                   <span className="absolute top-4 left-4 bg-black/60 backdrop-blur text-[11px] font-semibold text-white px-3 py-1 rounded-full shadow-sm">
-                    Proyek Varawebs
+                    {project.video ? "▶ Preview Video" : "Proyek Varawebs"}
                   </span>
                   <div className="absolute bottom-4 left-5 right-5 text-white">
                     <h3 className="font-bold text-lg">{project.title}</h3>
