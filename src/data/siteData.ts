@@ -113,6 +113,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     tagline: "VOYAGECORP",
     desc: "Aplikasi web untuk kebutuhan perjalanan korporat.",
     image: "/portofolio/voyagecorp.webp",
+    video: "/vidio/voyagecorp.mp4",
     theme: "bg-indigo-950 text-white",
     featured: true,
     icon: "fa-solid fa-plane-departure",

@@ -53,6 +53,7 @@ const HERO_PROJECTS = [
     title: "VoyageCorp",
     category: "Web App Travel Korporat",
     image: "/portofolio/voyagecorp.webp",
+    video: "/vidio/voyagecorp.mp4",
   },
   {
     title: "Velour",
