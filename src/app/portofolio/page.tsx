@@ -60,25 +60,22 @@ export default function PortfolioPage() {
                   </div>
                 )}
 
-                <div className="mt-3 px-3 py-2 flex items-start justify-between gap-4">
-                  <div className="flex items-start gap-3">
-                    <div className="w-9 h-9 rounded-xl bg-blue-50 border border-blue-100 text-blue-600 flex items-center justify-center text-sm shrink-0 mt-0.5">
+                <div className="mt-3 px-3 py-2 flex items-center justify-between gap-4">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="w-9 h-9 rounded-xl bg-blue-50 border border-blue-100 text-blue-600 flex items-center justify-center text-sm shrink-0">
                       <i className={item.icon} aria-hidden="true"></i>
                     </div>
-                    <div>
-                      <h3 className="text-sm sm:text-base font-bold text-slate-900">
+                    <div className="min-w-0">
+                      <h3 className="text-sm sm:text-base font-bold text-slate-900 leading-tight">
                         {item.title}
                       </h3>
-                      <p className="text-xs font-medium text-blue-600">
-                        {item.category}
-                      </p>
-                      <p className="text-xs text-slate-500 mt-1 leading-relaxed">
+                      <p className="text-xs text-slate-500 mt-0.5 leading-snug">
                         {item.desc}
                       </p>
                     </div>
                   </div>
-                  <span className="text-xs font-semibold text-slate-400 shrink-0 hidden sm:inline">
-                    Proyek Varawebs
+                  <span className="text-xs font-semibold text-blue-600 shrink-0 text-right hidden sm:inline">
+                    {item.category}
                   </span>
                 </div>
               </article>
