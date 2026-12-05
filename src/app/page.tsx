@@ -37,6 +37,7 @@ const HERO_PROJECTS = [
     title: "Lumea Aesthetic Clinic",
     category: "Website Klinik Estetika",
     image: "/portofolio/lumea.webp",
+    video: "/vidio/lumea.mp4",
   },
   {
     title: "SIT Tunas Cendekia",

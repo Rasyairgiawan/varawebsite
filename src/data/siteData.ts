@@ -79,6 +79,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     tagline: "LUMEA AESTHETIC CLINIC",
     desc: "Website klinik estetika untuk memperkenalkan layanan dan informasi klinik.",
     image: "/portofolio/lumea.webp",
+    video: "/vidio/lumea.mp4",
     theme: "bg-rose-950 text-white",
     featured: true,
     icon: "fa-solid fa-spa",
