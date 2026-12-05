@@ -28,9 +28,9 @@ export default function PortfolioPage() {
               delay={(idx % 2) * 150}
               className={item.featured ? "md:col-span-2" : "md:col-span-1"}
             >
-              <article className="bg-white rounded-3xl p-3 border border-slate-200/80 shadow-sm hover:-translate-y-1 transition-all h-full">
+              <article className="bg-white rounded-3xl p-3 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 h-full flex flex-col">
                 {item.video ? (
-                  <div className="relative w-full h-72 sm:h-96 rounded-2xl overflow-hidden bg-slate-900">
+                  <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-slate-900">
                     <video
                       src={item.video}
                       autoPlay
@@ -40,46 +40,44 @@ export default function PortfolioPage() {
                       aria-label={`Preview video ${item.title}`}
                       className="w-full h-full object-cover"
                     />
-                    <span className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-black/50 text-white text-xs font-medium backdrop-blur-sm">
+                    <span className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-black/60 text-white text-xs font-medium backdrop-blur-sm">
                       ▶ Preview Video
                     </span>
                   </div>
                 ) : (
-                  <div className={`relative w-full h-72 sm:h-80 rounded-2xl overflow-hidden ${item.theme}`}>
+                  <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden bg-slate-100 border border-slate-200/60">
                     <Image
                       src={item.image}
                       alt={`Tampilan proyek ${item.title}`}
                       loading="lazy"
-                      className="absolute inset-0 h-full w-full object-cover"
+                      className="w-full h-full object-cover object-top"
                       width={1200}
-                      height={800}
+                      height={750}
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-slate-950/10" />
-                    <div className="relative z-10 flex h-full flex-col justify-between p-6 sm:p-10">
-                      <div>
-                      <h2 className="text-2xl sm:text-4xl font-black uppercase tracking-tight leading-none mb-2">
-                        {item.tagline}
-                      </h2>
-                      <p className="text-xs sm:text-sm opacity-85">{item.desc}</p>
-                    </div>
-                      <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-black/30 text-white text-xs font-medium backdrop-blur-sm">
-                        Proyek Varawebs
-                      </span>
-                    </div>
+                    <span className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-black/60 text-white text-xs font-medium backdrop-blur-sm">
+                      Proyek Varawebs
+                    </span>
                   </div>
                 )}
 
-                <div className="mt-3 px-3 py-2 flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center text-sm">
+                <div className="mt-3 px-3 py-2 flex items-start justify-between gap-4">
+                  <div className="flex items-start gap-3">
+                    <div className="w-9 h-9 rounded-xl bg-slate-100 flex items-center justify-center text-sm shrink-0 mt-0.5">
                       {item.icon}
                     </div>
                     <div>
-                      <h3 className="text-sm font-bold text-slate-900">{item.title}</h3>
-                      <p className="text-xs text-slate-500">{item.category}</p>
+                      <h3 className="text-sm sm:text-base font-bold text-slate-900">
+                        {item.title}
+                      </h3>
+                      <p className="text-xs font-medium text-blue-600">
+                        {item.category}
+                      </p>
+                      <p className="text-xs text-slate-500 mt-1 leading-relaxed">
+                        {item.desc}
+                      </p>
                     </div>
                   </div>
-                  <span className="text-xs font-semibold text-slate-400">
+                  <span className="text-xs font-semibold text-slate-400 shrink-0 hidden sm:inline">
                     Proyek Varawebs
                   </span>
                 </div>
