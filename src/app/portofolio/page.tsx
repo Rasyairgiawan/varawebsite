@@ -54,29 +54,41 @@ export default function PortfolioPage() {
                       width={1200}
                       height={750}
                     />
-                    <span className="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-black/60 text-white text-xs font-medium backdrop-blur-sm">
-                      Proyek Varawebs
-                    </span>
                   </div>
                 )}
 
-                <div className="mt-3 px-3 py-2 flex items-center justify-between gap-4">
-                  <div className="flex items-center gap-3 min-w-0">
-                    <div className="w-9 h-9 rounded-xl bg-blue-50 border border-blue-100 text-blue-600 flex items-center justify-center text-sm shrink-0">
+                <div
+                  className={`mt-3 px-2 sm:px-3 py-2 flex gap-3 ${
+                    item.featured
+                      ? "flex-col sm:flex-row sm:items-center justify-between"
+                      : "items-start"
+                  }`}
+                >
+                  <div className="flex items-start gap-3 min-w-0 flex-1">
+                    <div className="w-9 h-9 rounded-xl bg-blue-50 border border-blue-100 text-blue-600 flex items-center justify-center text-sm shrink-0 mt-0.5">
                       <i className={item.icon} aria-hidden="true"></i>
                     </div>
-                    <div className="min-w-0">
-                      <h3 className="text-sm sm:text-base font-bold text-slate-900 leading-tight">
-                        {item.title}
-                      </h3>
-                      <p className="text-xs text-slate-500 mt-0.5 leading-snug">
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                        <h3 className="text-sm sm:text-base font-bold text-slate-900 leading-tight">
+                          {item.title}
+                        </h3>
+                        {!item.featured && (
+                          <span className="text-[11px] font-semibold text-blue-600 bg-blue-50 px-2.5 py-0.5 rounded-full shrink-0">
+                            {item.category}
+                          </span>
+                        )}
+                      </div>
+                      <p className="text-xs text-slate-500 mt-1 leading-snug">
                         {item.desc}
                       </p>
                     </div>
                   </div>
-                  <span className="text-xs font-semibold text-blue-600 shrink-0 text-right hidden sm:inline">
-                    {item.category}
-                  </span>
+                  {item.featured && (
+                    <span className="text-xs font-semibold text-blue-600 bg-blue-50 px-3 py-1 rounded-full shrink-0 self-start sm:self-center">
+                      {item.category}
+                    </span>
+                  )}
                 </div>
               </article>
             </ScrollReveal>
