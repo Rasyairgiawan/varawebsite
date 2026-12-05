@@ -96,10 +96,8 @@ export default function TestimonialCarousel() {
                   {item.desc}
                 </p>
                 <div className="flex items-center gap-3 pt-4 border-t border-slate-200 mt-auto">
-                  <div
-                    className="w-9 h-9 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center shrink-0"
-                  >
-                    {item.icon}
+                  <div className="w-9 h-9 rounded-full bg-blue-600 text-white text-xs flex items-center justify-center shrink-0">
+                    <i className={item.icon} aria-hidden="true"></i>
                   </div>
                   <div className="min-w-0">
                     <h4 className="text-xs font-bold text-slate-900 truncate">

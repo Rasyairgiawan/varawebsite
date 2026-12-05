@@ -157,8 +157,8 @@ export default function AboutTestimonialCarousel() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-transparent to-slate-950/80" />
                 <div className="relative z-10 flex items-center gap-2 border-b border-white/15 bg-slate-950/30 px-3 pb-2.5 pt-7 text-white">
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-600 text-[10px]">
-                    {item.icon}
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-600 text-[11px] text-white">
+                    <i className={item.icon} aria-hidden="true"></i>
                   </span>
                   <span className="truncate text-[11px] font-semibold">
                     {item.title}

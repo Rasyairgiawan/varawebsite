@@ -36,7 +36,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     video: "/vidio/rumahterapi.mp4",
     theme: "bg-slate-900 text-white",
     featured: true,
-    icon: "🏥",
+    icon: "fa-solid fa-stethoscope",
   },
   {
     id: 2,
@@ -48,7 +48,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     video: "/vidio/shanayaresort.mp4",
     theme: "bg-sky-950 text-white",
     featured: true,
-    icon: "🏡",
+    icon: "fa-solid fa-hotel",
   },
   {
     id: 3,
@@ -59,7 +59,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/portofolio/jurnalmengajar.png",
     theme: "bg-blue-950 text-white",
     featured: false,
-    icon: "📚",
+    icon: "fa-solid fa-book-open",
   },
   {
     id: 4,
@@ -70,7 +70,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/portofolio/gerobak.jpeg",
     theme: "bg-amber-950 text-white",
     featured: false,
-    icon: "🍽️",
+    icon: "fa-solid fa-utensils",
   },
   {
     id: 5,
@@ -81,7 +81,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/portofolio/lumea.webp",
     theme: "bg-rose-950 text-white",
     featured: true,
-    icon: "✨",
+    icon: "fa-solid fa-spa",
   },
   {
     id: 6,
@@ -93,7 +93,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     video: "/vidio/smartschool.mp4",
     theme: "bg-emerald-950 text-white",
     featured: false,
-    icon: "🎓",
+    icon: "fa-solid fa-graduation-cap",
   },
   {
     id: 7,
@@ -104,7 +104,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/portofolio/stuffsus.webp",
     theme: "bg-slate-950 text-white",
     featured: false,
-    icon: "👕",
+    icon: "fa-solid fa-shirt",
   },
   {
     id: 8,
@@ -115,7 +115,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/portofolio/voyagecorp.webp",
     theme: "bg-indigo-950 text-white",
     featured: true,
-    icon: "✈️",
+    icon: "fa-solid fa-plane-departure",
   },
   {
     id: 9,
@@ -126,7 +126,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/portofolio/velour.png",
     theme: "bg-neutral-950 text-white",
     featured: false,
-    icon: "👜",
+    icon: "fa-solid fa-bag-shopping",
   },
   {
     id: 10,
@@ -137,7 +137,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/portofolio/portofolio-pribadi.webp",
     theme: "bg-violet-950 text-white",
     featured: false,
-    icon: "💼",
+    icon: "fa-solid fa-briefcase",
   },
   {
     id: 11,
@@ -148,7 +148,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     image: "/portofolio/tukangsiap.png",
     theme: "bg-orange-950 text-white",
     featured: false,
-    icon: "🛠️",
+    icon: "fa-solid fa-screwdriver-wrench",
   },
 ];
 
