@@ -173,8 +173,8 @@ export default function AboutTestimonialCarousel() {
                   </p>
                 </div>
                 <div className="relative z-10 flex items-center gap-2 bg-slate-950/50 px-3 py-2 text-[10px] text-white/80">
-                  <i className="fa-solid fa-globe"></i>
-                  <span>varawebs.com</span>
+                  <i className="fa-brands fa-instagram"></i>
+                  <span>@varawebs</span>
                 </div>
               </div>
 

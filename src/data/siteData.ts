@@ -90,7 +90,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     tagline: "SIT TUNAS CENDEKIA",
     desc: "Website sekolah dengan informasi pendidikan dan pendaftaran siswa baru.",
     image: "/portofolio/scholl.png",
-    video: "/vidio/smartshcool.mp4",
+    video: "/vidio/smartschool.mp4",
     theme: "bg-emerald-950 text-white",
     featured: false,
     icon: "🎓",

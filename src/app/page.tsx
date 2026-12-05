@@ -42,7 +42,7 @@ const HERO_PROJECTS = [
     title: "SIT Tunas Cendekia",
     category: "PPDB Online · Website Sekolah",
     image: "/portofolio/scholl.png",
-    video: "/vidio/smartshcool.mp4",
+    video: "/vidio/smartschool.mp4",
   },
   {
     title: "Stuffsus",
